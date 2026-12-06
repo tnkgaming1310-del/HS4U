@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HS4U</title>
+
+  <style>
+    body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("doctor.jpg");
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+    h1 {
+      margin: 0;
+      padding: 24px;
+      color: rgb(255, 144, 236);
+      -webkit-text-stroke: 2px black;
+      font-size: 70px;
+      text-align: center;
+      font-family: "Atkinson Hyperlegible Next", sans-serif;
+    }
+
+    .content-panel {
+      box-sizing: border-box;
+      width: calc(100% - 48px);
+      max-width: 700px;
+      margin: 0 auto 24px;
+      padding: 24px;
+      background-color: rgba(255, 255, 255, 0.95);
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .content-panel p {
+      font-size: 30px;
+    }
+
+    /* Our Experts */
+    .experts {
+      padding: 24px;
+      text-align: center;
+    }
+
+    .expert-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .expert-card {
+      padding: 14px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .expert-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .expert-card h3 {
+      margin: 12px 0 0;
+    }
+
+    @media (max-width: 850px) {
+      .expert-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .expert-card {
+        grid-column: span 2;
+      }
+
+      .expert-card:nth-child(4) {
+        grid-column: 2 / span 2;
+      }
+
+      .expert-card:nth-child(5) {
+        grid-column: 4 / span 2;
+      }
+    }
+
+    /* More about us */
+    .doctor-details {
+      padding: 24px;
+    }
+
+    .doctor-details h2 {
+      max-width: 1000px;
+      margin: 0 auto 24px;
+      color: white;
+      text-align: center;
+      text-shadow: 0 2px 4px black;
+    }
+
+    .doctor-details-list {
+      display: grid;
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .doctor-detail-card {
+      display: grid;
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: 24px;
+      align-items: center;
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .doctor-detail-profile {
+      text-align: center;
+    }
+
+    .doctor-detail-profile img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .doctor-detail-profile h3 {
+      margin: 12px 0 4px;
+    }
+
+    .doctor-detail-title {
+      margin: 0;
+      color: #555;
+    }
+
+    .doctor-detail-description {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 42px;
+      }
+
+      .doctor-detail-card {
+        grid-template-columns: 1fr;
+      }
+
+      .doctor-detail-profile img {
+        max-width: 220px;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Healthcare system for you</h1>
+
+  <main class="content-panel">
+    <p>We are here to provide you with the best healthcare services.</p>
+  </main>
+
+  <section class="experts">
+    <h2>Our Experts</h2>
+
+    <div class="expert-grid">
+      <article class="expert-card">
+        <img src="Chaudoctor.jpg" alt="Nguyen Luu Minh Chau">
+        <h3>Nguyen Luu Minh Chau</h3>
+      </article>
+
+      <article class="expert-card">
+        <img src="Mydoctor.jpg" alt="Le Huyen My">
+        <h3>Le Huyen My</h3>
+      </article>
+
+      <article class="expert-card">
+        <img src="Hungdoctor.jpg" alt="Tran Vu Gia Hung">
+        <h3>Tran Vu Gia Hung</h3>
+      </article>
+
+      <article class="expert-card">
+        <img src="Ngandoctor.jpg" alt="Tran Nguyen Hoang Ngan">
+        <h3>Tran Nguyen Hoang Ngan</h3>
+      </article>
+
+      <article class="expert-card">
+        <img src="minhminhdoctor.jpg" alt="Nguyen Minh Minh">
+        <h3>Nguyen Minh Minh</h3>
+      </article>
+    </div>
+  </section>
+
+  <section class="doctor-details">
+    <h2>More about us</h2>
+
+    <div class="doctor-details-list">
+      <article class="doctor-detail-card">
+        <div class="doctor-detail-profile">
+          <img src="Hungdoctor.jpg" alt="Tran Vu Gia Hung">
+          <h3>Tran Vu Gia Hung</h3>
+          <p class="doctor-detail-title">Giáo sư (Professor)</p>
+        </div>
+        <p class="doctor-detail-description">
+          Thêm mô tả về bác sĩ tại đây.
+        </p>
+      </article>
+
+      <article class="doctor-detail-card">
+        <div class="doctor-detail-profile">
+          <img src="Mydoctor.jpg" alt="Le Huyen My">
+          <h3>Le Huyen My</h3>
+          <p class="doctor-detail-title">Bác sĩ</p>
+        </div>
+        <p class="doctor-detail-description">
+          Thêm mô tả về bác sĩ tại đây.
+        </p>
+      </article>
+
+      <article class="doctor-detail-card">
+        <div class="doctor-detail-profile">
+          <img src="Ngandoctor.jpg" alt="Tran Nguyen Hoang Ngan">
+          <h3>Tran Nguyen Hoang Ngan</h3>
+          <p class="doctor-detail-title">Bác sĩ</p>
+        </div>
+        <p class="doctor-detail-description">
+          Thêm mô tả về bác sĩ tại đây.
+        </p>
+      </article>
+
+      <article class="doctor-detail-card">
+        <div class="doctor-detail-profile">
+          <img src="minhminhdoctor.jpg" alt="Nguyen Minh Minh">
+          <h3>Nguyen Minh Minh</h3>
+          <p class="doctor-detail-title">Bác sĩ</p>
+        </div>
+        <p class="doctor-detail-description">
+          Thêm mô tả về bác sĩ tại đây.
+        </p>
+      </article>
+
+      <article class="doctor-detail-card">
+        <div class="doctor-detail-profile">
+          <img src="Chaudoctor.jpg" alt="Nguyen Luu Minh Chau">
+          <h3>Nguyen Luu Minh Chau</h3>
+          <p class="doctor-detail-title">Bác sĩ</p>
+        </div>
+        <p class="doctor-detail-description">
+          Thêm mô tả về bác sĩ tại đây.
+        </p>
+      </article>
+    </div>
+  </section>
+</body>
+</html>
